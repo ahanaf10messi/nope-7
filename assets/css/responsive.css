@@ -1,0 +1,212 @@
+@media (max-width: 768px) {
+
+    #heading {
+        display: none;
+    }
+
+    #search {
+        display: none;
+    }
+
+    #nav .drop button {
+        display: none;
+    }
+
+    #nav .ring {
+        display: none;
+    }
+
+    #nav {
+        padding: 10px 0;
+        background-color: white;
+        border-radius: 0px;
+        background-color: #EDEDED;
+    }
+
+    #banner {
+        padding: 0;
+    }
+
+    #banner .row {
+        padding: 0;
+        margin: 0;
+    }
+
+    #banner .image .offer {
+        right: 10px;
+        top: 20px;
+    }
+
+    #banner .image {
+        padding: 0;
+    }
+
+    #banner .details {
+        padding: 0;
+        text-align: center;
+    }
+
+    #banner .details h4 {
+        font-size: 40px;
+        padding: 5px 0;
+    }
+
+    #banner .details p {
+        padding-bottom: 0px;
+    }
+
+    .slick-dots {
+        margin-left: -35px;
+        padding-top: 20px;
+    }
+
+    #banner .right {
+        right: 4px;
+        margin-top: -20px;
+    }
+
+    #banner .left {
+        left: 4px;
+        margin-top: -20px;
+    }
+
+    #select {
+        padding: 10px 20px;
+        margin-bottom: 50px;
+    }
+
+    #select .row .box:first-child {
+        border-radius: 8px 8px 0 0px;
+    }
+
+    #select .row .box:last-child {
+        border-radius: 0px 0px 8px 8px;
+    }
+
+    #product {
+        padding-bottom: 90px;
+    }
+
+    #product .row {
+        padding: 0 25px;
+    }
+
+    #product .heading {
+        padding-bottom: 10px;
+    }
+
+    #product .boxes {
+        margin-bottom: 30px;
+    }
+
+    #product .cart_boxes {
+        padding-left: 10px;
+    }
+
+    #product .sale {
+        padding-left: 10px;
+    }
+
+    #drink {
+        padding: 0 20px;
+        padding-bottom: 10px !important;
+    }
+
+    #drink .milk,
+    #drink .juice,
+    #drink .nut {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    #product {
+        padding-bottom: 10px;
+    }
+
+    #timer {
+        background-image: none;
+        height: 400px;
+        margin: 0;
+        padding: 0px 20px;
+        padding-left: 0 !important;
+        background-color: #EDF2EE;
+    }
+
+    #timer .head .messi {
+        font-family: var(--font-family);
+        font-weight: 300;
+        font-size: 25px;
+        line-height: 100%;
+        letter-spacing: 0.02em;
+        text-transform: uppercase;
+        text-align: center;
+        color: var(--branding-success);
+        margin-bottom: 3px;
+    }
+
+    #timer .timer_box {
+        width: 70px;
+        padding-top: 14px !important;
+        height: 70px;
+    }
+
+    #timer .head {
+        padding-left: 15px;
+    }
+
+    #timer .parent {
+        padding-left: 12px !important;
+    }
+
+    #feature {
+        padding-top: 30px !important;
+        padding: 0 20px;
+        padding-bottom: 90px !important;
+    }
+
+    #feature .box {
+        width: 50%;
+        height: 360px;
+        position: relative;
+    }
+
+    #feature .item {
+        padding-top: 10px;
+    }
+
+
+    #news .row {
+        justify-content: center;
+        position: relative;
+        width: 90%;
+    }
+
+    #news .row .image {
+        display: block;
+        width: 90%;
+        height: 100%;
+    }
+
+    #news .row .details button {
+        right: 0px;
+    }
+
+    #news .close .klose {
+        right: 2px;
+        top: 2px;
+    }
+
+    #news .dont {
+        padding: 20px 0 !important;
+    }
+
+    #news .row .details {
+        display: block;
+        padding: 0;
+        width: 100%;
+        padding: 0 10px;
+    }
+
+ 
+
+}
